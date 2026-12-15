@@ -1,4 +1,3 @@
-
 # Hi, I'm Sviatoslav Ishchenko
 
 ### Data Analyst | Economist | Financial & Business Analytics
@@ -10,30 +9,94 @@
 
 ---
 
-## About Me
+I am a Data Analyst and Economist with **10+ years of professional experience** in financial analysis, manufacturing analytics and business planning.
 
-I am a Data Analyst and Economist with over 10 years of professional analytical experience, combining economic expertise, mathematical modeling, statistical methods, and modern data analysis tools to solve real-world business problems.
+I combine economic expertise, statistical methods, Python and Excel to evaluate business performance, identify trends, analyze profitability and support management decisions.
 
-My professional background includes financial and economic analysis, business performance evaluation, production data analysis, forecasting, and university teaching in economic and mathematical modeling.
+## Featured Projects
 
-I specialize in transforming complex datasets into structured analytical insights that support informed business decisions.
+### 1. Financial Performance & Profitability Analysis
 
-My current focus is on Python-based data analytics, econometric modeling, statistical analysis, and the development of practical data-driven solutions.
+[![Repository](https://img.shields.io/badge/View-Repository-181717?style=flat-square&logo=github)](https://github.com/SviatoslavIshchenko/financial-profitability-analysis)
+[![PDF Report](https://img.shields.io/badge/Executive_Summary-PDF-B91C1C?style=flat-square)](https://github.com/SviatoslavIshchenko/financial-profitability-analysis/blob/main/reports/Financial_Profitability_Executive_Summary.pdf)
+
+**Business objective:** Evaluate business profitability and investigate the relationship between financial structure and profit margins.
+
+| Project Metric | Scope |
+|---|---:|
+| Businesses analyzed | 150 |
+| U.S. regions covered | 40 |
+| Core regression models | 3 |
+| Alternative regression specifications | 6 |
+| Sensitivity scenarios | 4 |
+
+**Key findings:** Excluding one influential observation changed the mean profit margin by 81.65 percentage points, while the median changed by only 0.29 percentage points. The analysis highlights the importance of robust benchmarking, regression diagnostics and sensitivity analysis.
+
+**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn, SciPy, Statsmodels.
+
+[Explore the Jupyter Notebook](https://github.com/SviatoslavIshchenko/financial-profitability-analysis/blob/main/notebooks/Financial_Profitability_Analysis_Final.ipynb)
+
+---
+
+### 2. Retail Sales & Returns Analysis
+
+[![Repository](https://img.shields.io/badge/View-Repository-181717?style=flat-square&logo=github)](https://github.com/SviatoslavIshchenko/retail-sales-and-returns)
+[![PDF Report](https://img.shields.io/badge/Business_Report-PDF-B91C1C?style=flat-square)](https://github.com/SviatoslavIshchenko/retail-sales-and-returns/blob/main/reports/Retail_Report_Final.pdf)
+
+**Business objective:** Analyze e-commerce sales performance, identify the main sources of product returns and evaluate opportunities to reduce refunds.
+
+| Project Metric | Result |
+|---|---:|
+| Simulated retail orders | 12,000 |
+| Product categories | 5 |
+| Gross sales | $819,302 |
+| Net sales | $706,753 |
+| Return rate | 12.2% |
+| Data visualizations | 10 |
+
+**Key findings:** Footwear recorded the highest return rate of 21.7%, while apparel accounted for 48.9% of all returned orders. A hypothetical 10% reduction in apparel fit-related refunds could retain approximately $2,903 before implementation costs, assuming unchanged sales.
+
+**Analytical methods:** Exploratory data analysis, KPI calculations, category comparisons, Pareto analysis and scenario analysis.
+
+**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn.
+
+[Explore the Jupyter Notebook](https://github.com/SviatoslavIshchenko/retail-sales-and-returns/blob/main/Retail_Analytics_Final.ipynb) · [View the Dataset](https://github.com/SviatoslavIshchenko/retail-sales-and-returns/blob/main/orders.csv)
+
+---
+
+### 3. Loan Approval Prediction
+
+[![Repository](https://img.shields.io/badge/View-Repository-181717?style=flat-square&logo=github)](https://github.com/SviatoslavIshchenko/loan_prediction)
+
+**Business objective:** Evaluate machine learning models for predicting historical loan approval decisions and demonstrate their integration into a Django web application.
+
+| Project Metric | Result |
+|---|---:|
+| Loan applications | 381 |
+| Classification models evaluated | 4 |
+| Training observations | 304 |
+| Testing observations | 77 |
+| Logistic Regression accuracy | 85.71% |
+| ROC-AUC | 0.8405 |
+
+**Key findings:** Logistic Regression achieved 85.71% accuracy and a ROC-AUC of 0.8405 on the held-out test dataset. The project demonstrates model evaluation, predictive analytics and web application integration in an educational setting.
+
+**Technologies:** Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, Django.
+
+[Exploratory Data Analysis](https://github.com/SviatoslavIshchenko/loan_prediction/blob/main/notebooks/01_EDA.ipynb) · [Machine Learning & Model Evaluation](https://github.com/SviatoslavIshchenko/loan_prediction/blob/main/notebooks/02_Machine_Learning.ipynb)
 
 ---
 
 ## Core Competencies
 
 - Exploratory Data Analysis (EDA)
-- Financial and Business Analysis
+- Financial and Business Analytics
 - Statistical Analysis and Hypothesis Testing
 - Econometric and Regression Modeling
-- Business Forecasting
-- Financial Performance and Profitability Analysis
+- Business Forecasting and Scenario Analysis
 - Data Cleaning, Transformation and Validation
 - Data Visualization and Reporting
-- Sensitivity Analysis and Model Diagnostics
-- Business Decision Support
+- Profitability and Operational Performance Analysis
 
 ---
 
@@ -67,112 +130,28 @@ My current focus is on Python-based data analytics, econometric modeling, statis
 
 ---
 
-## Featured Projects
-
-### 1. Business Financial Performance and Profitability Analysis
-
-[![Repository](https://img.shields.io/badge/View-Repository-181717?style=flat-square&logo=github)](https://github.com/SviatoslavIshchenko/financial-profitability-analysis)
-
-A comprehensive financial and econometric analysis of business profitability using Python and statistical modeling.
-
-| Project Metric | Scope |
-|---|---:|
-| Businesses analyzed | 150 |
-| U.S. regions covered | 40 |
-| Analytical sections | 16 |
-| Alternative regression specifications | 6 |
-| Core regression models | 3 |
-| Sensitivity scenarios | 4 |
-| Robustness indicators per core model | 11 |
-
-**Key analytical components:**
-
-- Data cleaning and validation
-- Descriptive statistics
-- Exploratory data analysis
-- Outlier detection and assessment
-- Correlation and multicollinearity analysis
-- Regional profitability benchmarking
-- Econometric regression modeling
-- Regression diagnostics
-- Influence and sensitivity analysis
-- Model robustness assessment
-- Business implications and recommendations
-
-**Key business insight:**
-
-The analysis demonstrates the limitations of using financial structure indicators alone to explain business profitability and highlights the importance of model diagnostics, influential observations, and robustness assessment in financial decision-making.
-
-**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn, SciPy, Statsmodels, Jupyter Notebook.
-
----
-
-### 2. Loan Approval Prediction
-
-[![Repository](https://img.shields.io/badge/View-Repository-181717?style=flat-square&logo=github)](https://github.com/SviatoslavIshchenko/loan_prediction)
-
-A machine learning project focused on loan approval prediction using Logistic Regression and Django.
-
-The project combines statistical classification methods with web application development to demonstrate the practical application of predictive analytics in financial decision support.
-
-**Technologies:** Python, Logistic Regression, Django, Jupyter Notebook.
-
----
-
 ## Professional Background
 
-### Economics & Business Analytics
+### Economics & Manufacturing Analytics
 
-Over 10 years of professional analytical experience in:
-
-- Financial and economic analysis
-- Business performance monitoring
-- Production and operational data analysis
-- Cost and profitability analysis
-- Business planning and forecasting
-- Analytical reporting and management decision support
+Over 10 years of professional analytical experience covering financial and economic analysis, production reporting, cost analysis, business planning, forecasting and management decision support.
 
 ### Academic & Research Experience
 
-University teaching and research experience in economics, statistics, and economic and mathematical modeling.
+I hold a **Candidate of Economic Sciences degree** (Ukrainian research doctorate) and have university teaching experience in economics, statistics and mathematical modeling at **Yuriy Fedkovych Chernivtsi National University**.
 
-My academic background provides a strong foundation in quantitative methods, mathematical reasoning, statistical inference, and econometric analysis.
-
----
-
-## Areas of Interest
-
-- Business Intelligence and Data Analytics
-- Financial Analytics
-- Applied Statistics
-- Econometric Modeling
-- Time Series Analysis and Forecasting
-- Predictive Analytics
-- Data Visualization
-- Business Process Optimization
-- Data-Driven Decision-Making
-
----
-
-## Current Focus
-
-- Developing end-to-end data analytics projects
-- Expanding Python-based analytical capabilities
-- Applying statistical and econometric methods to business problems
-- Improving predictive modeling and forecasting skills
-- Building a professional data analytics portfolio
+My academic background provides a strong foundation in quantitative methods, statistical inference, economic analysis and mathematical modeling.
 
 ---
 
 ## Connect with Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sviatoslavishchenko/)
-
 [![Upwork](https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~01883099b156947b20)
 
 **Location:** Chernivtsi, Ukraine
 
-**Open to:** Data Analyst opportunities, freelance analytical projects, and professional collaboration.
+**Open to:** Data Analyst opportunities, freelance analytics projects and professional collaboration.
 
 ---
 
