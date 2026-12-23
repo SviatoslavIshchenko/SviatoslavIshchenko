@@ -38,7 +38,47 @@ I combine economic expertise, statistical methods, Python and Excel to evaluate 
 
 ---
 
-### 2. Retail Sales & Returns Analysis
+### 2. OLX iPhone Market Analysis
+
+[![Repository](https://img.shields.io/badge/View-Repository-181717?logo=github)](https://github.com/SviatoslavIshchenko/olx-iphone-market-analysis)
+[![Executive Summary](https://img.shields.io/badge/Executive_Summary-PDF-red)](https://github.com/SviatoslavIshchenko/olx-iphone-market-analysis/blob/main/reports/OLX_iPhone_Market_Analysis_Executive_Summary.pdf)
+
+**Business objective:** Transform unstructured marketplace
+data into structured datasets, econometric models,
+competitive price benchmarks and business insights.
+
+| Project Metric | Result |
+|---|---:|
+| Extracted product listings | 51 |
+| Analytical variables | 57 |
+| Unique iPhone models | 24 |
+| Locations covered | 31 |
+| Econometric model specifications | 5 |
+| Automated tests passed | 1,041 |
+| Combined code coverage | 93% |
+| Scraper code coverage | 100% |
+
+**Key findings:** Model age and premium variants demonstrated
+significant conditional associations with asking prices.
+The selected predictive model achieved a cross-validated
+R² of 0.8762 on the analyzed sample.
+
+**Analytical methods:** Web scraping, data quality assessment,
+feature engineering, SQL analytics, hedonic pricing models,
+regression diagnostics, cross-validation and competitive
+price benchmarking.
+
+**Technologies:** Python, BeautifulSoup, Pandas, NumPy,
+SQLite, SciPy, Statsmodels, Scikit-learn, Matplotlib,
+Seaborn, Pytest.
+
+[Exploratory Data Analysis](https://github.com/SviatoslavIshchenko/olx-iphone-market-analysis/blob/main/notebooks/01_exploratory_data_analysis.ipynb) ·
+[Econometric Modeling](https://github.com/SviatoslavIshchenko/olx-iphone-market-analysis/blob/main/notebooks/02_statistical_econometric_modeling.ipynb) ·
+[Business Insights](https://github.com/SviatoslavIshchenko/olx-iphone-market-analysis/blob/main/notebooks/03_business_insights.ipynb)
+
+---
+
+### 3. Retail Sales & Returns Analysis
 
 [![Repository](https://img.shields.io/badge/View-Repository-181717?style=flat-square&logo=github)](https://github.com/SviatoslavIshchenko/retail-sales-and-returns)
 [![PDF Report](https://img.shields.io/badge/Business_Report-PDF-B91C1C?style=flat-square)](https://github.com/SviatoslavIshchenko/retail-sales-and-returns/blob/main/reports/Retail_Report_Final.pdf)
@@ -64,7 +104,7 @@ I combine economic expertise, statistical methods, Python and Excel to evaluate 
 
 ---
 
-### 3. Loan Approval Prediction
+### 4. Loan Approval Prediction
 
 [![Repository](https://img.shields.io/badge/View-Repository-181717?style=flat-square&logo=github)](https://github.com/SviatoslavIshchenko/loan_prediction)
 
@@ -97,6 +137,11 @@ I combine economic expertise, statistical methods, Python and Excel to evaluate 
 - Data Cleaning, Transformation and Validation
 - Data Visualization and Reporting
 - Profitability and Operational Performance Analysis
+- Web Scraping and Automated Data Extraction
+- Data Engineering and ETL Pipelines
+- SQL and Relational Database Analytics
+- Market Research and Competitive Price Benchmarking
+- Automated Testing and Data Quality Assurance
 
 ---
 
@@ -108,6 +153,13 @@ I combine economic expertise, statistical methods, Python and Excel to evaluate 
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
+
+### Web Scraping, Data Engineering & Testing
+
+![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-3776AB?style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
 
 ### Statistical Modeling & Machine Learning
 
